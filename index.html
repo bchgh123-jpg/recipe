@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="stylesheet" href="master.css">
+    <meta charset="UTF-8">
+    <title>Restaurant Menu</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Anton&display=swap');
+</style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2 style="color: rgb(76, 115, 99);" class="Aa">Recipe</h2>
+        <div class="menu">
+            <a onclick="showSection('home')">Hot Drinks </a>
+            <a onclick="showSection('hot')"></a>
+            <a onclick="showSection('cold')">Cold Drinks</a>
+            <a onclick="showSection('food')">Food</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <div class="container section active" id="home">
+        <h2 class="Ss">HOT DRINKS</h2>
+        <br>
+        <div class="cards">
+            <div class="card">
+                <img src="photo/Screenshot 2026-01-04 204409.png" alt="" >
+                <h3 class="Hh" >TEA</h3>
+            </div>
+
+            <div class="card">
+                <img src="photo/Screenshot 2026-01-04 204457.png" alt="">
+                <h3 class="Hh">TEA LATTE</h3>
+            </div>
+
+            <div class="card">
+                <img src="photo/How to Make Ginger Tea With Lemon.jpg" alt="">
+                <h3 class="Hh">HOT Ginger</h3>
+            </div>
+
+            <div class="card">
+                <img src="photo/Instant Pot® Mulled Apple Cider.jpg" alt="">
+                <h3 class="Hh">HOT HEALTHY</h3>
+            </div>
+
+            <div class="card">
+                <img src="photo/5-Minute Magical Ginger Tea That Soothes Instantly.jpg" alt="">
+                <h3 class="Hh">HOT CIDER</h3>
+            </div>
+<br><br>
+            <div class="card">
+                <img src="photo/O poder curativo dos chás_ Receitas infalíveis.jpg" alt="">
+                <h3 class="Hh">HERBAL MIX</h3>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- HOT DRINKS -->
+    <div class="container section" id="hot">
+        <h2>Hot Drinks</h2>
+        <br>
+        <div class="cards">
+            <!-- Add items here -->
+        </div>
+    </div>
+
+    <!-- COLD DRINKS -->
+    <div class="container section" id="cold">
+        <h2>Cold Drinks</h2>
+        <br>
+        <div class="cards">
+            <!-- Add items here -->
+        </div>
+    </div>
+
+    <!-- FOOD -->
+    <div class="container section" id="food">
+        <h2>fo</h2>
+        <br>
+        <div class="cards">
+            <!-- Add items here -->
+        </div>
+    </div>
+
+    <script>
+        function showSection(id) {
+            let sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+
+</body>
+
+</html>
